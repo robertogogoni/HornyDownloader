@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HornyDownloader is a Windows desktop app for checking media links, managing downloads and organizing a local video library. Learn about its optional Reddit access and privacy controls.">
+  <meta name="referrer" content="no-referrer">
+  <title>HornyDownloader · Windows media manager</title>
+  <link rel="icon" href="app.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./"><img src="app.svg" alt="" width="36" height="36">HornyDownloader</a>
+    <nav aria-label="Main">
+      <a href="#reddit">Reddit access</a>
+      <a href="#privacy">Privacy</a>
+      <a href="https://github.com/robertogogoni/HornyDownloader">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="platform"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M0 0h7.5v7.5H0zm8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zm8.5 0H16V16H8.5z"/></svg> Windows desktop app</p>
+        <h1 id="title">Your videos,<br>on your PC.</h1>
+        <p class="intro">HornyDownloader checks links for available videos, queues downloads and organizes saved files in a local library.</p>
+        <a class="action" href="#reddit">How Reddit access works <span aria-hidden="true">↓</span></a>
+        <p class="notice">For adults 18+ · Save only media you have permission to download.</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="queue">
+          <div class="bar"><img src="app.svg" alt="" width="21" height="21">HornyDownloader <span>—　□　×</span></div>
+          <div class="inside">
+            <div class="line"><strong>Downloads</strong><small>2 videos</small></div>
+            <div class="clip">
+              <svg viewBox="0 0 110 76" aria-hidden="true">
+                <rect width="110" height="76" fill="#dceaf8"/>
+                <circle fill="#fff" cx="76" cy="22" r="11"/>
+                <path fill="#99bbdd" d="M0 46 34 11l31 35 20-14 25 21v23H0z"/>
+                <path fill="#eff8ff" d="m22 24 12-13 13 15-9-5-4 5-4-5z"/>
+                <path fill="#476e9f" d="M0 34 24 51l29 9 57-21v37H0z"/>
+                <path fill="#294c70" d="m0 57 18-8 63 19 29-7v15H0z"/>
+              </svg>
+              <div><b>Mountain pass</b><small>1080p · Downloading</small><div class="track"></div></div>
+            </div>
+            <div class="clip">
+              <svg viewBox="0 0 110 76" aria-hidden="true">
+                <rect width="110" height="76" fill="#ffdbc3"/>
+                <circle cx="37" cy="40" r="18" fill="#fff9de"/>
+                <path fill="#cc7964" d="M0 53 55 45l35-23 20 4v50H0z"/>
+                <path fill="#82506b" d="M0 59 22 54l46 2 42-17v37H0z"/>
+                <path fill="#443851" d="m0 40 24 5 32 18 54 9v4H0z"/>
+              </svg>
+              <div><b>Valley at sunset</b><small>720p · MP4</small><small class="done">✓ Saved to Library</small></div>
+            </div>
+          </div>
+        </div>
+        <small class="caption">Example queue</small>
+      </div>
+    </section>
+    <section class="detail" id="reddit" aria-labelledby="reddit-title">
+      <h2 id="reddit-title">Reddit access</h2>
+      <div>
+        <h3>What the app reads</h3>
+        <p>Paste a Reddit post or share link, or choose a community to browse. HD checks the post ID and community before looking for an attached video. It can check several links together and skip repeated posts.</p>
+        <h3>What you authorize</h3>
+        <p>The optional Reddit integration uses the <code>read</code> permission for post details and community listings. HD does not post, vote, send messages or moderate communities. The current version accepts a user-supplied OAuth access token from an approved client.</p>
+        <h3>What can be saved</h3>
+        <p>When a post links to a supported public video, HD checks the media host separately. A public title or preview does not guarantee a downloadable file. Reddit can restrict mature content even when a user can play it on Reddit.</p>
+        <p>HornyDownloader is independent of Reddit. Use of its Data API requires <a href="https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy">Reddit’s approval</a>.</p>
+      </div>
+    </section>
+    <section class="detail" id="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy</h2>
+      <div>
+        <h3>Requests from your PC</h3>
+        <p>Reddit receives requests for the posts or communities you select. Media sites receive requests for pages, previews and files you open or save. These services can see your IP address and the requested resource.</p>
+        <h3>Account access</h3>
+        <p>HD sends the Reddit access token only to <code>oauth.reddit.com</code>. It keeps the token in memory for a single check, a navigator window or the running session, depending on your choice. To end session access, choose <strong>Disconnect Reddit</strong> in the subreddit navigator or exit the app.</p>
+        <h3>Files and history</h3>
+        <p>Downloaded media, exported copies, queue records and library information can remain on your computer after you disconnect. Manage saved items in HD and check your export folder for separate copies.</p>
+        <p>This page is hosted on GitHub Pages. It has no sign-in form, tracking scripts or media uploads. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a> covers its hosting service.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <strong>HornyDownloader</strong>
+    <div><a href="https://github.com/robertogogoni/HornyDownloader/issues">Report an issue ↗</a>
+    <p>Issues are public. Leave out private links, tokens and personal information.</p></div>
+  </footer>
+</body>
+</html>
